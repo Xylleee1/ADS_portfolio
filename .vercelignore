@@ -1,0 +1,10 @@
+app/local.php
+.htaccess
+**/.htaccess
+README.md
+DEPLOY-VERCEL.md
+.env.example
+.git
+.git/**
+bin/**
+database/**
